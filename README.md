@@ -16,6 +16,7 @@ TriLux OS is a converged operating system designed to natively orchestrate binar
 - [TRILUX-TS-003](docs/TRILUX-TS-003.md) — Threat Model & Security Architecture v1.0 (normative — adversary classes A1–A6, threat catalogue, invariants SI-1–SI-10, PQC posture, SECURITY-CORE profile)
 - [TRILUX-TS-004](docs/TRILUX-TS-004.md) — TSI Reference Manual v1.0 (normative ABI — every call, struct, error code, concurrency rule, and the versioning policy; this manual governs the wire surface)
 - [TRILUX-FINALE](docs/TRILUX-FINALE.md) — Finale: the capstone — the thesis, the five commitments, the consolidated invariant set (A1–A4 · S1–S10 · I1–I4), what TriLux refuses, and the closing statement of the program
+- [TRILUX-LLM](docs/TRILUX-LLM.md) — TRILUX-LLM Complete Package v1.0: the cognitive layer — manifest, model card, three-plane runtime, training pipeline S0–S6, invariant enforcement, TSI bridge API, evaluation, deployment profiles, roadmap
 
 ---
 
