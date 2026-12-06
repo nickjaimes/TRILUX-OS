@@ -8,7 +8,9 @@ TriLux OS is a converged operating system designed to natively orchestrate binar
 
 **Founder & author:** Nicolas E. Santiago — QUENNE Initiative
 
-**Specification:** [TriLux OS — Comprehensive Architecture Specification v1.0](docs/TRILUX-TS-001.md) (normative — TSI, scheduling semantics, QMMU, CES/QEC, security model, real-time guarantees)
+**Specifications:**
+- [TRILUX-TS-001](docs/TRILUX-TS-001.md) — Comprehensive Architecture Specification v1.0 (normative — TSI, scheduling semantics, QMMU, CES/QEC, security model, real-time guarantees)
+- [TRILUX-TS-002](docs/TRILUX-TS-002.md) — Smart Connectivity & Smart Adaptability, Design Specification v1.0 (SCF, AIL, Adaptation Contracts, degradation ladder)
 
 ---
 
