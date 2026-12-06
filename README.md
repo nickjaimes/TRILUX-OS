@@ -11,6 +11,7 @@ TriLux OS is a converged operating system designed to natively orchestrate binar
 **Specifications:**
 - [TRILUX-TS-001](docs/TRILUX-TS-001.md) — Comprehensive Architecture Specification v1.0 (normative — TSI, scheduling semantics, QMMU, CES/QEC, security model, real-time guarantees)
 - [TRILUX-TS-002](docs/TRILUX-TS-002.md) — Smart Connectivity & Smart Adaptability, Design Specification v1.0 (SCF, AIL, Adaptation Contracts, degradation ladder)
+- [TRILUX-EP-001](docs/TRILUX-EP-001.md) — Engineering Execution Plan v1.0 (sim-first program: milestones M0–M8, conformance profiles, formal verification, T3 hardware campaigns, risk register)
 
 ---
 
