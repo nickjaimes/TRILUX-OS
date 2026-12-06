@@ -306,7 +306,7 @@ We welcome contributions in kernel scheduling, photonic calibration, QEC decoder
 
 ## License
 
-TriLux OS is released under the Apache License 2.0 for the kernel and runtime, and MIT for tools and examples. See LICENSE and LICENSE-MIT.
+TriLux OS is released under the MIT License. See LICENSE.
 
 ---
 
